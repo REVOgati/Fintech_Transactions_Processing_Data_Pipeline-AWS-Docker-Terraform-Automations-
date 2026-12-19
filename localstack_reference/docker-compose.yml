@@ -1,0 +1,14 @@
+services:
+  localstack:
+    image: localstack/localstack:2026.12.0
+    container_name: localstack-hackathon
+    ports:
+      - "127.0.0.1:4566:4566"
+      - "127.0.0.1:4510-4559:4510-4559"
+    environment:
+      - SERVICES=s3,sqs,sns,dynamodb,lambda,iam,logs,events
+      - AWS_DEFAULT_REGION=us-east-1
+      - LOCALSTACK_AUTH_TOKEN=${LOCALSTACK_AUTH_TOKEN}
+    volumes:
+      - "./.localstack-data:/var/lib/localstack" #If localstack-data does not exist, it is created at container runtime by docker
+      - "/var/run/docker.sock:/var/run/docker.sock"
