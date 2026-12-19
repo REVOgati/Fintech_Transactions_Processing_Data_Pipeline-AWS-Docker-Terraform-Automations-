@@ -1,0 +1,225 @@
+[
+  {
+    "transaction_id": "TXN-97596098B2CC",
+    "account_id": "ACC-1002",
+    "merchant_id": "MCH-TRANSIT-PAY",
+    "amount": 2056.22,
+    "currency": "EUR",
+    "channel": "MPESA",
+    "timestamp": "2026-12-18T14:47:18.659655+00:00"
+  },
+  {
+    "transaction_id": "TXN-A89C7C96E455",
+    "account_id": "ACC-1022",
+    "merchant_id": "MCH-PHARMACY-PLUS",
+    "amount": 217053.61,
+    "currency": "KES",
+    "channel": "CARD",
+    "timestamp": "2026-12-18T16:23:18.660212+00:00"
+  },
+  {
+    "transaction_id": "TXN-862F96A3F58F",
+    "account_id": "ACC-1014",
+    "merchant_id": "MCH-PHARMACY-PLUS",
+    "amount": 6264.1,
+    "currency": "EUR",
+    "channel": "MPESA",
+    "timestamp": "2026-12-18T15:05:18.659440+00:00"
+  },
+  {
+    "transaction_id": "TXN-862F96A3F58F",
+    "account_id": "ACC-1014",
+    "merchant_id": "MCH-PHARMACY-PLUS",
+    "amount": 6264.1,
+    "currency": "EUR",
+    "channel": "MPESA",
+    "timestamp": "2026-12-18T15:05:18.659440+00:00"
+  },
+  {
+    "transaction_id": "TXN-A5F1E15113BE",
+    "account_id": "ACC-1007",
+    "merchant_id": "MCH-KPLC-UTILITY",
+    "amount": 13285.06,
+    "currency": "USD",
+    "channel": "MPESA",
+    "timestamp": "2026-12-18T16:01:18.661503+00:00"
+  },
+  {
+    "transaction_id": "TXN-FF776BA65078",
+    "account_id": "ACC-1016",
+    "merchant_id": "MCH-TRANSIT-PAY",
+    "amount": 403472.41,
+    "currency": "KES",
+    "channel": "CARD",
+    "timestamp": "2026-12-18T16:24:18.660115+00:00"
+  },
+  {
+    "transaction_id": "TXN-09097C132060",
+    "account_id": "ACC-1016",
+    "merchant_id": "MCH-PHARMACY-PLUS",
+    "amount": 4959.33,
+    "currency": "KES",
+    "channel": "MPESA",
+    "timestamp": "2026-12-18T14:43:18.660093+00:00"
+  },
+  {
+    "transaction_id": "TXN-E9D940AB8742",
+    "account_id": "ACC-1008",
+    "merchant_id": "MCH-NAIROBI-GROCERY",
+    "amount": 8830.54,
+    "currency": "KES",
+    "channel": "MPESA",
+    "timestamp": "2026-12-18T14:34:18.659576+00:00"
+  },
+  {
+    "transaction_id": "TXN-1F8F3C377E24",
+    "account_id": "ACC-1007",
+    "merchant_id": "MCH-PHARMACY-PLUS",
+    "amount": 9257.2,
+    "currency": "EUR",
+    "channel": "BANK_TRANSFER",
+    "timestamp": "2026-12-18T15:36:18.659614+00:00"
+  },
+  {
+    "transaction_id": "TXN-B41969A0E38B",
+    "merchant_id": "MCH-PHARMACY-PLUS",
+    "amount": 11025.86,
+    "currency": "KES",
+    "channel": "MPESA",
+    "timestamp": "2026-12-18T15:01:18.661346+00:00"
+  },
+  {
+    "transaction_id": "TXN-A1DDE84A1BA7",
+    "account_id": "ACC-1024",
+    "merchant_id": "MCH-ONLINE-RETAIL",
+    "amount": 1128.53,
+    "currency": "KES",
+    "channel": "BANK_TRANSFER",
+    "timestamp": "2026-12-18T16:25:18.661674+00:00"
+  },
+  {
+    "transaction_id": "TXN-BE17C567224F",
+    "account_id": "ACC-1019",
+    "merchant_id": "MCH-NAIROBI-GROCERY",
+    "amount": 8518.78,
+    "currency": "EUR",
+    "channel": "BANK_TRANSFER",
+    "timestamp": "2026-12-18T15:37:18.660243+00:00"
+  },
+  {
+    "transaction_id": "TXN-9DAC65D5476E",
+    "account_id": "ACC-1002",
+    "merchant_id": "MCH-ONLINE-RETAIL",
+    "amount": 2671.71,
+    "currency": "EUR",
+    "channel": "MPESA",
+    "timestamp": "2026-12-18T15:56:18.661634+00:00"
+  },
+  {
+    "transaction_id": "TXN-D7975FB8D3FC",
+    "account_id": "ACC-1023",
+    "merchant_id": "MCH-KPLC-UTILITY",
+    "amount": 13590.74,
+    "currency": "EUR",
+    "channel": "MPESA",
+    "timestamp": "2026-12-18T15:18:18.659887+00:00"
+  },
+  {
+    "transaction_id": "TXN-1ED8475EB32D",
+    "account_id": "ACC-1012",
+    "merchant_id": "MCH-KPLC-UTILITY",
+    "amount": 14641.46,
+    "currency": "KES",
+    "channel": "CARD",
+    "timestamp": "2026-12-18T15:59:18.661550+00:00"
+  },
+  {
+    "transaction_id": "TXN-6B455D0F5002",
+    "account_id": "ACC-1013",
+    "merchant_id": "MCH-PHARMACY-PLUS",
+    "amount": 3731.56,
+    "currency": "USD",
+    "channel": "BANK_TRANSFER",
+    "timestamp": "2026-12-18T16:27:18.660265+00:00"
+  },
+  {
+    "transaction_id": "TXN-5100F1B9BD99",
+    "account_id": "ACC-1008",
+    "merchant_id": "MCH-NAIROBI-GROCERY",
+    "amount": 8290.35,
+    "currency": "KES",
+    "channel": "CARD",
+    "timestamp": "2026-12-18T15:02:18.661589+00:00"
+  },
+  {
+    "transaction_id": "TXN-77584AF25019",
+    "account_id": "ACC-1016",
+    "merchant_id": "MCH-NAIROBI-GROCERY",
+    "amount": 4849.73,
+    "currency": "KES",
+    "channel": "BANK_TRANSFER",
+    "timestamp": "2026-12-18T15:55:18.659993+00:00"
+  },
+  {
+    "transaction_id": "TXN-26D9F5BD4E1E",
+    "account_id": "ACC-1025",
+    "merchant_id": "MCH-TRANSIT-PAY",
+    "amount": 11026.32,
+    "currency": "USD",
+    "channel": "BANK_TRANSFER",
+    "timestamp": "2026-12-18T15:43:18.660142+00:00"
+  },
+  {
+    "transaction_id": "TXN-295B88187788",
+    "merchant_id": "MCH-NAIROBI-GROCERY",
+    "amount": 4942.01,
+    "currency": "KES",
+    "channel": "BANK_TRANSFER",
+    "timestamp": "2026-12-18T14:40:18.660182+00:00"
+  },
+  {
+    "transaction_id": "TXN-97596098B2CC",
+    "account_id": "ACC-1002",
+    "merchant_id": "MCH-TRANSIT-PAY",
+    "amount": 2056.22,
+    "currency": "EUR",
+    "channel": "MPESA",
+    "timestamp": "2026-12-18T14:47:18.659655+00:00"
+  },
+  {
+    "transaction_id": "TXN-1D390D85A213",
+    "account_id": "ACC-1014",
+    "merchant_id": "MCH-TRANSIT-PAY",
+    "amount": 1662.7,
+    "currency": "USD",
+    "channel": "CARD",
+    "timestamp": "2026-12-18T14:51:18.659692+00:00"
+  },
+  {
+    "transaction_id": "TXN-B5B02DE2F83B",
+    "account_id": "ACC-1021",
+    "merchant_id": "MCH-KPLC-UTILITY",
+    "amount": 5116.96,
+    "currency": "USD",
+    "channel": "CARD",
+    "timestamp": "2026-12-18T14:45:18.660285+00:00"
+  },
+  {
+    "transaction_id": "TXN-EFA0C0E18C4A",
+    "account_id": "ACC-1007",
+    "merchant_id": "MCH-NAIROBI-GROCERY",
+    "amount": 2597.61,
+    "currency": "KES",
+    "channel": "MPESA",
+    "timestamp": "2026-12-18T15:39:18.660073+00:00"
+  },
+  {
+    "transaction_id": "TXN-F3B921285AC4",
+    "account_id": "ACC-1019",
+    "merchant_id": "MCH-ONLINE-RETAIL",
+    "amount": 11767.57,
+    "currency": "EUR",
+    "channel": "BANK_TRANSFER",
+    "timestamp": "2026-12-18T15:23:18.660042+00:00"
+  }
+]
