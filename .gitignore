@@ -1,3 +1,10 @@
 .env
 *.env
 myvenv/
+# Terraform local state & secret variable files
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+
