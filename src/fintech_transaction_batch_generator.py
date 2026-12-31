@@ -175,7 +175,7 @@ def main() -> int:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path("data/sample_batch.json"),
+        default=Path("data/sample_batch_two.json"),
         help="Output JSON file path (default: data/sample_batch.json).",
     )
     parser.add_argument("--seed", type=int, default=None, help="Optional random seed for reproducible output.")

@@ -7,4 +7,5 @@ myvenv/
 *.tfstate.*
 *.tfvars
 !example.tfvars
-
+/test_area
+test_area/
